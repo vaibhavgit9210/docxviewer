@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DOCX Opener</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="theme-dark">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">D</div>
+        <div>
+          <div class="brand-title">DOCX Opener</div>
+          <div class="brand-sub">Fast, local, private</div>
+        </div>
+      </div>
+      <div class="actions">
+        <label class="file-button">
+          <input id="fileInput" type="file" accept=".docx" />
+          Open DOCX
+        </label>
+        <button id="themeToggle" class="ghost">Light mode</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section id="dropZone" class="dropzone" aria-label="Drop DOCX here">
+        <div class="drop-inner">
+          <div class="drop-title">Drop your DOCX here</div>
+          <div class="drop-sub">Or click “Open DOCX” to pick a local file</div>
+          <div class="drop-meta">No uploads. Everything stays in your browser.</div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <div class="panel-title">Preview</div>
+            <div id="fileMeta" class="panel-sub">No file loaded</div>
+          </div>
+          <button id="clearBtn" class="ghost" disabled>Clear</button>
+        </div>
+        <article id="output" class="doc"></article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Powered by mammoth.js (client-side)</span>
+      <span>Ready for GitHub Pages</span>
+    </footer>
+
+    <script src="https://unpkg.com/mammoth@1.6.0/mammoth.browser.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
